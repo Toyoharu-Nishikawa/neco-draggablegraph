@@ -1,4 +1,5 @@
-import {CustomElem as DraggableGraph} from "../../lib/index.js"
+//import {CustomElem as DraggableGraph} from "../../lib/index.js"
+import {CustomElem as DraggableGraph} from "../../lib/dist/index.js"
 
 export const TAG_NAME = import.meta.url.split("/")?.slice(3,-1)?.join("-").toLowerCase() ?? "origin"
 
