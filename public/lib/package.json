@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "plotly.js-dist-min": "^3.1.0",
+    "sci": "^7.13.2"
+  }
+}
